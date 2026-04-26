@@ -1,0 +1,34 @@
+Metadata-Version: 2.4
+Name: auto_coding_agent
+Version: 0.1.0
+Summary: An autonomous coding agent powered by Claude
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: anthropic>=0.40.0
+Requires-Dist: python-dotenv>=1.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0; extra == "dev"
+
+# Auto Coding Agent
+
+A Claude Code-enabled autonomous coding agent.
+
+## Development
+
+This project uses [Ralph](https://github.com/frankbria/ralph-claude-code) for autonomous development.
+
+### Setup
+
+```bash
+# Install dependencies
+pip install -e .
+
+# Run tests
+pytest
+```
+
+### Project Structure
+
+- `src/auto_coding_agent/` - Main source code
+- `tests/` - Test files
